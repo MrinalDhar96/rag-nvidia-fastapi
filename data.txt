@@ -1,0 +1,5 @@
+NVIDIA Nemotron 3 Super is a 120B parameter model.
+It uses a Mixture-of-Experts architecture.
+It supports long-context reasoning and coding tasks.
+TensorRT-LLM is used for optimized inference.
+Triton Inference Server is used for serving models.
